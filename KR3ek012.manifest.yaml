@@ -1,0 +1,674 @@
+canonical_identifier: bkk:krp/KR3ek012/v1
+canonical_location: https://kanripo.org/bkk/KR3ek012/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 外科精要
+  identifiers:
+    krp: KR3ek012
+  tags:
+    kr-categories: KR3ek
+    tls-dates: dat04350
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ek012.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ek012_000.yaml, hash: 'sha256:8631530f8a9a2444810f55134043fa12797ed82d9f5a5751d88234f0b9e81f45'}
+  - {seq: 1, filename: KR3ek012_001.yaml, hash: 'sha256:903e52b4f2a56ab0c49688c8b9cf16ece93d8b8848f50a5546f2834d718dd33e'}
+  - {seq: 2, filename: KR3ek012_002.yaml, hash: 'sha256:5e361cdd0a6794b22477bd58b2ba3f3a5ba347b8ff2231a8853f5c35df7104a9'}
+  - {seq: 3, filename: KR3ek012_003.yaml, hash: 'sha256:485856fba1408edc7d3b66ac087c968d8cddc1c1338148e8f2f3612e70a8aae9'}
+  - {seq: 0, filename: KR3ek012_000.yaml, hash: 'sha256:8631530f8a9a2444810f55134043fa12797ed82d9f5a5751d88234f0b9e81f45'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ek012_000.markers.yaml, hash: 'sha256:79cf530131c6857f29c6b3adca2a87f8fe2474ab8414dafe89c1ddfce518c217'}
+  - {seq: 1, role: markers, filename: assets/KR3ek012_001.markers.yaml, hash: 'sha256:c0ddc10823f2bff8c5f1e6a9d0d5f2272d91c080110b07f32e0ecbdf7e41d821'}
+  - {seq: 2, role: markers, filename: assets/KR3ek012_002.markers.yaml, hash: 'sha256:f9db0cd92e34b5e41b2036fdbe5058f37816c707fda9ef7cc1e3f648934e6977'}
+  - {seq: 3, role: markers, filename: assets/KR3ek012_003.markers.yaml, hash: 'sha256:93fe34304d231644cc4b844490b7ea86e585a73f8d656e74e289d6f24831da23'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ek012_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 900
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek012_jc_000-d3.h1s1
+    span:
+    - front
+    - 900
+    - 1111
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 9018
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d2
+    span:
+    - body
+    - 2
+    - 1553
+  label: 療發背癰疽灸法用藥第一
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d3
+    span:
+    - body
+    - 1553
+    - 1883
+  label: 癰疽備論第二
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d4
+    span:
+    - body
+    - 1883
+    - 2074
+  label: 癰疽灸法論第三
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d5
+    span:
+    - body
+    - 2074
+    - 2542
+  label: 騎竹馬灸法第四
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d6
+    span:
+    - body
+    - 2542
+    - 2823
+  label: 論隔蒜灸得效第五
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d7
+    span:
+    - body
+    - 2823
+    - 3000
+  label: 背疽腫漫尋頭灸法第六
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d8
+    span:
+    - body
+    - 3000
+    - 3137
+  label: 蒜餅施用分其輕重第七
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d9
+    span:
+    - body
+    - 3137
+    - 3597
+  label: 灸法要論第八
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d10
+    span:
+    - body
+    - 3597
+    - 4259
+  label: 癰疽灼艾痛癢論第九
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d11
+    span:
+    - body
+    - 4259
+    - 4871
+  label: 腦疽灸法第十
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d12
+    span:
+    - body
+    - 4871
+    - 6640
+  label: 癰疽既灸服藥護臟腑論第十一
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d13
+    span:
+    - body
+    - 6640
+    - 6802
+  label: 馬益卿先生癰疽論第十二
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d14
+    span:
+    - body
+    - 6802
+    - 7143
+  label: 癰疽敘論第十三
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d15
+    span:
+    - body
+    - 7143
+    - 7315
+  label: 素問良用要論第十四
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d16
+    span:
+    - body
+    - 7315
+    - 7413
+  label: 千金良用備要方論第十五
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d17
+    span:
+    - body
+    - 7413
+    - 7529
+  label: 別脈辨證論第十六
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d18
+    span:
+    - body
+    - 7529
+    - 7694
+  label: 癰疽脈症第十七
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d19
+    span:
+    - body
+    - 7694
+    - 8078
+  label: 治癰疽用藥大綱第十八
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d20
+    span:
+    - body
+    - 8078
+    - 8259
+  label: 論癰疽嘔逆症第十九
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d21
+    span:
+    - body
+    - 8259
+    - 8378
+  label: 論癰疽之源第二十
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d22
+    span:
+    - body
+    - 8378
+    - 8688
+  label: 華佗論癰疽瘡腫第二十一
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek012_jc_001-d4d23
+    span:
+    - body
+    - 8688
+    - 9018
+  label: 論背疽其源有五第二十二
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5.h1s1
+    span:
+    - body
+    - 0
+    - 9417
+  label: 卷中
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d2
+    span:
+    - body
+    - 2
+    - 389
+  label: 癰疽分表裡證論第二十三
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d3
+    span:
+    - body
+    - 389
+    - 1120
+  label: 察疽發有內外之別第二十四
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d4
+    span:
+    - body
+    - 1120
+    - 2387
+  label: 辨癰疽陰陽淺深緩急治法第二十五
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d5
+    span:
+    - body
+    - 2387
+    - 2530
+  label: 論善惡形症第二十六
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d6
+    span:
+    - body
+    - 2530
+    - 2906
+  label: 論生死形症第二十七
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d7
+    span:
+    - body
+    - 2906
+    - 3814
+  label: 形症逆順務在先明第二十八
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d8
+    span:
+    - body
+    - 3814
+    - 4027
+  label: 發背治貴在早論第二十九
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d9
+    span:
+    - body
+    - 4027
+    - 4533
+  label: 瘡出未辨用津潤墨圍論第三十
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d10
+    span:
+    - body
+    - 4533
+    - 4932
+  label: 看色灼艾防蔓論第三十一
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d11
+    span:
+    - body
+    - 4932
+    - 5565
+  label: 論瘡口冷澀難合第三十二
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d12
+    span:
+    - body
+    - 5565
+    - 6252
+  label: 用藥溫涼須防秘泄論第三十三
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d13
+    span:
+    - body
+    - 6252
+    - 6495
+  label: 生白痂切護勿觸論第三十四
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d14
+    span:
+    - body
+    - 6495
+    - 7002
+  label: 體察愛護論第三十五
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d15
+    span:
+    - body
+    - 7002
+    - 7125
+  label: 用香藥調治論第三十六
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d16
+    span:
+    - body
+    - 7125
+    - 7317
+  label: 飲食居處戒忌第三十七
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ek012_jc_002-d5d17
+    span:
+    - body
+    - 7317
+    - 9417
+  label: 論醫者更易良方第三十八
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 10144
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d2
+    span:
+    - body
+    - 2
+    - 355
+  label: 論癰疽用麥飯石膏治效第三十九
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d3
+    span:
+    - body
+    - 355
+    - 1263
+  label: 論癰疽敷神異膏功用第四十
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d4
+    span:
+    - body
+    - 1263
+    - 1716
+  label: 論癰疽口緊小硬論第四十一
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d5
+    span:
+    - body
+    - 1716
+    - 2449
+  label: 論癰疽喉舌生瘡如菌第四十二
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d6
+    span:
+    - body
+    - 2449
+    - 2728
+  label: 論癰疽膿成用替針丸藥第四十三
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d7
+    span:
+    - body
+    - 2728
+    - 3046
+  label: 論癰疽割傷第四十四
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d8
+    span:
+    - body
+    - 3046
+    - 3278
+  label: 論癰疽寒熱多汗用藥第四十五
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d9
+    span:
+    - body
+    - 3278
+    - 3477
+  label: 論癰疽食毒物發熱第四十六
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d10
+    span:
+    - body
+    - 3477
+    - 3694
+  label: 論癰疽作渴當調補精氣第四十七
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d11
+    span:
+    - body
+    - 3694
+    - 4299
+  label: 論癰疽將安發熱作渴第四十八
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d12
+    span:
+    - body
+    - 4299
+    - 4640
+  label: 論癰疽口乾作渴症不同第四十九
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d13
+    span:
+    - body
+    - 4640
+    - 4843
+  label: 論癰疽發熱屬腎虛第五十
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d14
+    span:
+    - body
+    - 4843
+    - 4979
+  label: 論癰疽將安當補氣血第五十一
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d15
+    span:
+    - body
+    - 4979
+    - 5527
+  label: 論癰疽服藥捷徑第五十二
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d16
+    span:
+    - body
+    - 5527
+    - 5903
+  label: 調節飲食當平胃氣論第五十三
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d17
+    span:
+    - body
+    - 5903
+    - 7840
+  label: 論癰疽成漏脈例第五十四
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d18
+    span:
+    - body
+    - 7840
+    - 7983
+  label: 洪丞相方用蜞針法第五十五
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d19
+    span:
+    - body
+    - 7983
+    - 8948
+  label: 癰疽經驗雜方
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek012_jc_003-d6d20
+    span:
+    - body
+    - 8948
+    - 10144
+  label: 拾遺附
+  type: section
+  level: 2
+- ref:
+    seq: 0
+    marker_id: KR3ek012_jc_000-d7.h1s1
+    span:
+    - body
+    - 0
+    - 1859
+  label: 附錄
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ek012_jc_000-d7d2
+    span:
+    - body
+    - 2
+    - 1859
+  label: 瘡瘍隱括關鍵處治之法
+  type: section
+  level: 2
+hash: sha256:3e818ed9c8d28d1b369733b48aaa9feaaa9afc3e569fa0c1c2ec8f76085710d3
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
