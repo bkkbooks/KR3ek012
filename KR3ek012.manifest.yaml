@@ -17,16 +17,16 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ek012_000.yaml, hash: 'sha256:8631530f8a9a2444810f55134043fa12797ed82d9f5a5751d88234f0b9e81f45'}
-  - {seq: 1, filename: KR3ek012_001.yaml, hash: 'sha256:903e52b4f2a56ab0c49688c8b9cf16ece93d8b8848f50a5546f2834d718dd33e'}
-  - {seq: 2, filename: KR3ek012_002.yaml, hash: 'sha256:5e361cdd0a6794b22477bd58b2ba3f3a5ba347b8ff2231a8853f5c35df7104a9'}
-  - {seq: 3, filename: KR3ek012_003.yaml, hash: 'sha256:485856fba1408edc7d3b66ac087c968d8cddc1c1338148e8f2f3612e70a8aae9'}
-  - {seq: 0, filename: KR3ek012_000.yaml, hash: 'sha256:8631530f8a9a2444810f55134043fa12797ed82d9f5a5751d88234f0b9e81f45'}
+  - {seq: 0, filename: KR3ek012_000.yaml, hash: 'sha256:3d741d8b5566609f5b1a951c82052100cf8d324e723bea2e6a127622de7fac1f'}
+  - {seq: 1, filename: KR3ek012_001.yaml, hash: 'sha256:5934f6c8d391251c9d3e6ec08efb0fb616192792ce3ba23ce65b74227a1b4f36'}
+  - {seq: 2, filename: KR3ek012_002.yaml, hash: 'sha256:186c65969287670b23a3b9e638b7029635d282b62e9ca3d47fb8266736959c06'}
+  - {seq: 3, filename: KR3ek012_003.yaml, hash: 'sha256:a7e428c5114396a69e11eda3c3de7a462753b804896f228071fcf37bff750800'}
+  - {seq: 0, filename: KR3ek012_000.yaml, hash: 'sha256:3d741d8b5566609f5b1a951c82052100cf8d324e723bea2e6a127622de7fac1f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ek012_000.markers.yaml, hash: 'sha256:79cf530131c6857f29c6b3adca2a87f8fe2474ab8414dafe89c1ddfce518c217'}
-  - {seq: 1, role: markers, filename: assets/KR3ek012_001.markers.yaml, hash: 'sha256:c0ddc10823f2bff8c5f1e6a9d0d5f2272d91c080110b07f32e0ecbdf7e41d821'}
-  - {seq: 2, role: markers, filename: assets/KR3ek012_002.markers.yaml, hash: 'sha256:f9db0cd92e34b5e41b2036fdbe5058f37816c707fda9ef7cc1e3f648934e6977'}
-  - {seq: 3, role: markers, filename: assets/KR3ek012_003.markers.yaml, hash: 'sha256:93fe34304d231644cc4b844490b7ea86e585a73f8d656e74e289d6f24831da23'}
+  - {seq: 0, role: markers, filename: assets/KR3ek012_000.markers.yaml, hash: 'sha256:96e8e0964ab1ae4c88efdb749021da3faa07f276e8ca64f9c33cbc84068a9a27'}
+  - {seq: 1, role: markers, filename: assets/KR3ek012_001.markers.yaml, hash: 'sha256:bd041189de8b1941beeba434c95b7318238b3ea4062802ed5559ec331bb4dc19'}
+  - {seq: 2, role: markers, filename: assets/KR3ek012_002.markers.yaml, hash: 'sha256:0b9e038e08e8a96abed28d65212bcfe07a50bf341cdefc60c9538f86de4a6aaa'}
+  - {seq: 3, role: markers, filename: assets/KR3ek012_003.markers.yaml, hash: 'sha256:ba00226c82c071beb63510327681a0ecc0708989504ae507305f9c1d17d904f1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -668,7 +668,4 @@ table_of_contents:
   label: 瘡瘍隱括關鍵處治之法
   type: section
   level: 2
-hash: sha256:3e818ed9c8d28d1b369733b48aaa9feaaa9afc3e569fa0c1c2ec8f76085710d3
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a6aaa382acd35c2f35a0ceab4b3a6c0c5d6a48dfdf3657f55f612a8e5f739b28
